@@ -1,0 +1,1 @@
+This is the output content to be saved in the file.
