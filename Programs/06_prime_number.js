@@ -39,7 +39,7 @@ function print_all_prime_numbers_and_store_into_outputfile(startNum, endNum) {
     }
 }
 
-print_all_prime_numbers_and_store_into_outputfile(1, 100000);
+print_all_prime_numbers_and_store_into_outputfile(1, 100);
 
 function save_output_to_file(filename, content) {
     const fs = require('fs');
