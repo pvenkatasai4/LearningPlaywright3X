@@ -19,3 +19,17 @@ if (side1 <= 0 || side2 <= 0 || side3 <= 0) {
 } else {
     console.log("Scalene");
 }
+
+
+let scores = [10, 20, 30, 40, 50,100, 80, 90, 70, 60];
+let grades = scores.map(s => s>70 ?  "pass" : "fail");
+console.log(grades);
+let grades2 = scores.filter(s => s>70);
+console.log(grades2);
+let total = scores.reduce((acc, curr) => acc + curr, 0);
+console.log(total);
+
+//sorting the array
+let sortedScores = scores.sort((a, b) => a - b);
+console.log(sortedScores);
+console.log(sortedScores.slice(2, 5));
