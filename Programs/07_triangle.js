@@ -33,3 +33,25 @@ console.log(total);
 let sortedScores = scores.sort((a, b) => a - b);
 console.log(sortedScores);
 console.log(sortedScores.slice(2, 5));
+
+const arr = [1, 2, 3, 4, 5];
+console.log(arr.filter(num=>num>=5));
+
+console.log(typeof NaN);
+console.log(x); 
+let x = 5;
+
+
+const arr = [1, 2, 3];
+arr.push(4);
+console.log(arr);
+
+console.log(0 ?? 'hello');
+
+
+let a = 5;
+let b = a++;
+console.log(a, b);
+
+
+if ('') { console.log('yes'); } else { console.log('no'); }
