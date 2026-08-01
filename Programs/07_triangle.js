@@ -38,11 +38,12 @@ const arr = [1, 2, 3, 4, 5];
 console.log(arr.filter(num=>num>=5));
 
 console.log(typeof NaN);
-console.log(x); 
+
 let x = 5;
+console.log(x);
 
 
-const arr = [1, 2, 3];
+const arr1 = [1, 2, 3];
 arr.push(4);
 console.log(arr);
 
