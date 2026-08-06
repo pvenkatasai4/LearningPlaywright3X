@@ -15,3 +15,4 @@ Copy and paste this prompt whenever you want an `.md` concept explainer saved he
 > Explain **compiler vs interpreter** in a table view with clear comparison columns. Use a simple code/file example to walk through each layer. Save it as a `.md` file inside the `IQ_Notes` folder.
 
 > Explain **stack vs heap memory** in a table view with clear comparison columns. Use a simple code/file example to walk through each layer. Save it as a `.md` file inside the `IQ_Notes` folder.
+![alt text](image.png)

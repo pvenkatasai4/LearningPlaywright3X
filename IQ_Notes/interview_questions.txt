@@ -1,0 +1,5 @@
+what is hoisting in  js ?
+difference between var, let and const ?
+functions with expressions are not hoisted
+scope of functions
+
